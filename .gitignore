@@ -1,0 +1,11 @@
+# Ambiente virtual Python
+.venv/
+venv/
+
+# Arquivos de cache do Python
+__pycache__/
+*.py[cod]
+
+# Configurações locais da IDE (PyCharm / VS Code)
+.idea/
+.vscode/
